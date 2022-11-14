@@ -61,10 +61,13 @@ I think this is unecessary / overkill for creating and gathering the documentati
 
 ### Wiki
 The wiki lets us edit / add to the same section of data collaboratively, but doesnt have any project management features.
+
 It could be useful to store the shared content for the report, as we might not need to track a deadline for it, include it in a milestone etc..
 
 
 ### Issues - Project kanban board - milestones
 Issues lets us use all the task specific management features, and we can use the Projects tab to track / organise them.
+
 We label each issue front-end, back-end, report etc.. 
+
 We use milestones to group tasks based on deadlines. For example, this is what needs to be done before testing, midterm/final submission etc.
