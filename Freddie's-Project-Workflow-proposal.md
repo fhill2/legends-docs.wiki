@@ -71,3 +71,13 @@ Issues lets us use all the task specific management features, and we can use the
 We label each issue front-end, back-end, report etc.. 
 
 We use milestones to group tasks based on deadlines. For example, this is what needs to be done before testing, midterm/final submission etc.
+
+
+___
+#### Some other workflows worth looking into
+
+We commit all changes to the report and any other documentation to a separate repo.
+
+We use a tool to convert our markdown formatted report -> pdf for the final submission (if the submission requires pdf)
+
+
