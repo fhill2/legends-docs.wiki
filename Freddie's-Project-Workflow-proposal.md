@@ -21,7 +21,7 @@ Any documentation can be written into the issue, or into a wiki page and linked 
 
 For example, a TODO list for the feature, brainstorm, journal / progress of the feature being implemented.
 
-3 - Track the issue using Github Project kanban boards.
+3 - Track the issue using [Github Project kanban boards](https://github.com/users/fhill2/projects/1/views/1).
 
 ### Shared Documentation Workflow
 
