@@ -76,8 +76,8 @@ We use milestones to group tasks based on deadlines. For example, this is what n
 ___
 #### Some other workflows worth looking into
 
-We commit all changes to the report and any other documentation to a separate repo.
+docs-as-code approach: the opposite of the workflow above. We commit all changes to the report and any other documentation to a separate repo as if we are commiting source code files.
 
-We use a tool to convert our markdown formatted report -> pdf for the final submission (if the submission requires pdf)
+We can use a tool to convert our markdown formatted report -> pdf for the final submission (if the submission requires pdf)
 
 
